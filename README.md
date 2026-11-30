@@ -58,6 +58,8 @@ Estou procurando **estágio em IA**.
 ---
 
 ## 📂 Projetos em destaque
+**CitroHub** · Projeto para uma pequena empresa
+Sistema web de atendimento, rotas de entrega, estoque e frota, feito com FastAPI. Usa um LLM para organizar o atendimento por e-mail e extrair pedidos.
 
 **Glaux: módulo de RAG** · Residência em IA, Instituto Eldorado
 Plataforma de estudos com agentes de IA integrada ao Canvas. Fiz em dupla o módulo de busca: PyMuPDF, embeddings E5 com sentence-transformers e ChromaDB.
@@ -65,8 +67,7 @@ Plataforma de estudos com agentes de IA integrada ao Canvas. Fiz em dupla o mód
 **Detecção de desinformação** · Residência em IA, Instituto Eldorado
 Classificador LinearSVC com TF-IDF no Fake.br-Corpus (F1-macro de 0,97) e uma nota de confiabilidade gerada com Regressão Logística.
 
-**CitroHub** · Projeto para uma pequena empresa
-Sistema web de atendimento, rotas de entrega, estoque e frota, feito com FastAPI. Usa um LLM para organizar o atendimento por e-mail e extrair pedidos.
+
 
 ---
 
